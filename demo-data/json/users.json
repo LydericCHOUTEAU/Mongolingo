@@ -1,0 +1,10 @@
+[
+  { "userId": "U001", "name": "Alice Martin", "email": "alice@example.com", "country": "France", "age": 23, "score": 940, "stats": { "streak": 12, "xp": 3400 } },
+  { "userId": "U002", "name": "Bruno Silva", "email": "bruno@example.com", "country": "Spain", "age": 29, "score": 810, "stats": { "streak": 8, "xp": 2700 } },
+  { "userId": "U003", "name": "Chloe Dubois", "email": "chloe@example.com", "country": "France", "age": 19, "score": 720, "stats": { "streak": 5, "xp": 1900 } },
+  { "userId": "U004", "name": "Diego Rossi", "email": "diego@example.com", "country": "Italy", "age": 31, "score": 670, "stats": { "streak": 4, "xp": 1600 } },
+  { "userId": "U005", "name": "Emma Johnson", "email": "emma@example.com", "country": "UK", "age": 27, "score": 990, "stats": { "streak": 20, "xp": 4100 } },
+  { "userId": "U006", "name": "Fatima Noor", "email": "fatima@example.com", "country": "Morocco", "age": 22, "score": 560, "stats": { "streak": 3, "xp": 1200 } },
+  { "userId": "U007", "name": "Alex Varga", "email": "alex@example.com", "country": "Hungary", "age": 35, "score": 880, "stats": { "streak": 9, "xp": 3000 } },
+  { "userId": "U008", "name": "Nina Keller", "email": "nina@example.com", "country": "Germany", "age": 24, "score": 450, "stats": { "streak": 1, "xp": 800 } }
+]

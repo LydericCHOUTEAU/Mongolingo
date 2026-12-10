@@ -1,0 +1,5 @@
+[
+  { "courseId": "C001", "title": "MongoDB Foundations", "category": "query", "difficultyBand": "easy" },
+  { "courseId": "C002", "title": "Aggregation Mastery", "category": "aggregation", "difficultyBand": "hard" },
+  { "courseId": "C003", "title": "Performance and Indexes", "category": "performance", "difficultyBand": "medium" }
+]

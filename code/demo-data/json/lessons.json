@@ -1,0 +1,8 @@
+[
+  { "lessonId": "L001", "courseId": "C001", "title": "Find basics", "level": "beginner", "difficulty": 2, "tags": ["find", "projection"] },
+  { "lessonId": "L002", "courseId": "C001", "title": "Sorting and limit", "level": "beginner", "difficulty": 3, "tags": ["sort", "limit"] },
+  { "lessonId": "L003", "courseId": "C001", "title": "Comparisons", "level": "intermediate", "difficulty": 5, "tags": ["operators", "filter"] },
+  { "lessonId": "L004", "courseId": "C002", "title": "Group and average", "level": "intermediate", "difficulty": 6, "tags": ["aggregation", "group"] },
+  { "lessonId": "L005", "courseId": "C002", "title": "Lookup joins", "level": "advanced", "difficulty": 8, "tags": ["aggregation", "lookup"] },
+  { "lessonId": "L006", "courseId": "C003", "title": "Window ranking", "level": "advanced", "difficulty": 9, "tags": ["window", "aggregation"] }
+]

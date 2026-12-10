@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "courses",
+  "type": "object",
+  "required": ["courseId", "title", "category", "difficultyBand"],
+  "properties": {
+    "courseId": { "type": "string" },
+    "title": { "type": "string" },
+    "category": { "type": "string" },
+    "difficultyBand": { "type": "string", "enum": ["easy", "medium", "hard"] }
+  },
+  "additionalProperties": true
+}

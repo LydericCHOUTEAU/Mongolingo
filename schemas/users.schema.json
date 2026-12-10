@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "users",
+  "type": "object",
+  "required": ["userId", "name", "email", "country", "age", "score", "stats"],
+  "properties": {
+    "userId": { "type": "string" },
+    "name": { "type": "string" },
+    "email": { "type": "string" },
+    "country": { "type": "string" },
+    "age": { "type": "integer", "minimum": 0 },
+    "score": { "type": "integer", "minimum": 0 },
+    "stats": {
+      "type": "object",
+      "required": ["streak", "xp"],
+      "properties": {
+        "streak": { "type": "integer", "minimum": 0 },
+        "xp": { "type": "integer", "minimum": 0 }
+      }
+    }
+  },
+  "additionalProperties": true
+}
